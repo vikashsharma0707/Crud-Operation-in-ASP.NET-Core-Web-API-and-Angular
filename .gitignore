@@ -1,0 +1,81 @@
+# =============================================
+# .gitignore - Full-Stack Employee Management
+# (ASP.NET Core + Angular)
+# =============================================
+
+# ================
+# General / OS Files
+# ================
+.DS_Store
+Thumbs.db
+ehthumbs.db
+*.tmp
+*.bak
+*.swp
+*.lock
+*.log
+
+# ================
+# .NET / Backend
+# ================
+bin/
+obj/
+*.user
+*.suo
+*.userprefs
+*.csproj.user
+*.sln.docstates
+*.cache
+*.vs/
+.vscode/
+appsettings.*.json               # local sensitive settings
+*.pfx
+*.snk
+Migrations/*.Designer.cs
+Migrations/*.ModelSnapshot.cs
+wwwroot/
+
+# ================
+# Angular / Frontend
+# ================
+node_modules/
+dist/
+build/
+coverage/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Angular build artifacts
+.angular/
+*.ngc
+*.ngfactory.js
+*.ngsummary.json
+
+# Editor / IDE
+.idea/
+*.sublime-project
+*.sublime-workspace
+.vscode/
+
+# ================
+# Other Tools / Misc
+# ================
+*.bak
+*.cache
+*.DS_Store
+*.swp
+package-lock.json               # optional - अगर yarn यूज कर रहे हो तो रख सकते हो
+yarn.lock
+
+# Deployment / CI files (अगर यूज कर रहे हो तो uncomment कर दो)
+# .github/
+# .gitlab-ci.yml
+# docker-compose.yml
+# Dockerfile
